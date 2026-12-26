@@ -47,12 +47,11 @@ Backend-focused software engineer with ~3 years of experience building productio
 
 ## Current Focus
 
-```text
+
 - Building resilient backend services on GCP
 - Improving observability and deployment reliability
 - Expanding reusable automation patterns
 - Shipping practical tools that reduce manual work
-```
 
 ---
 
