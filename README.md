@@ -26,7 +26,7 @@
 
 ## About Me
 
-Backend-focused software engineer with ~3 years of experience building production systems that automate real work.
+Backend-focused software engineer with ~4 years of experience building production systems that automate real work.
 
 - Building Python-first backend services and APIs
 - Deploying serverless systems on Google Cloud (Cloud Run, Cloud Functions Gen2)
