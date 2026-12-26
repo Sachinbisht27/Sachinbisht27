@@ -36,16 +36,6 @@ Backend-focused software engineer with ~3 years of experience building productio
 
 ---
 
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,gcp,docker,postgres,mysql,githubactions,linux,git,react,nextjs&perline=7" alt="Tech stack icons" />
-
-</div>
-
----
-
 ## What I Build
 
 - Cloud automation services with monitoring, alerting, and reliable deployments
