@@ -55,26 +55,6 @@ Backend-focused software engineer with ~3 years of experience building productio
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-
-<img src="https://img.shields.io/github/followers/Sachinbisht27?style=for-the-badge&label=Followers" alt="Followers" />
-<img src="https://img.shields.io/github/commit-activity/y/Sachinbisht27/Sachinbisht27?style=for-the-badge&label=Commits%20This%20Year" alt="Commits this year" />
-<img src="https://img.shields.io/github/last-commit/Sachinbisht27/Sachinbisht27?style=for-the-badge&label=Last%20Profile%20Update" alt="Last profile update" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Sachinbisht27&theme=transparent&hide_border=true" alt="GitHub streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sachinbisht27&bg_color=ffffff00&color=38bdf8&line=38bdf8&point=94a3b8&area=true&hide_border=true" alt="GitHub activity graph" />
-
-</div>
-
----
-
 ## Current Focus
 
 ```text
