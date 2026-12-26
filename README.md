@@ -9,17 +9,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+reliable+backend+systems;Cloud-native+automation+on+GCP;APIs%2C+data+pipelines%2C+and+CI%2FCD+workflows" alt="Typing animation" />
 </p>
 
-<p>
-  <a href="https://github.com/Sachinbisht27?tab=followers"><img src="https://img.shields.io/github/followers/Sachinbisht27?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Sachinbisht27&style=for-the-badge&color=0ea5e9" alt="Profile views" />
-  <img src="https://img.shields.io/github/stars/Sachinbisht27?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge" alt="Total stars" />
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/sachin-bisht-080981158/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/sachinbisht272"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-</p>
-
 </div>
 
 ---
